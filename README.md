@@ -3,6 +3,14 @@
 ## Project Overview
 Analysis of Zomato restaurant data across countries and cities to understand restaurant distribution, ratings, pricing, and service options (table booking, online delivery). Built with MySQL, Power BI, Tableau and Excel.
 
+## Dashboard Screenshots
+
+### Power BI
+![Power BI Dashboard](PowerBI_Dashboard.png)
+
+### Tableau
+![Tableau Dashboard](Tableau_Dashboard.png)
+
 ## Objectives
 - Build a country map table and a calendar table (with financial month and quarter)
 - Analyse restaurant counts by country and city
